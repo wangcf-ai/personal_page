@@ -37,14 +37,14 @@
     .muted{color:var(--muted)}.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
     .btn{display:inline-block;padding:10px 15px;border:1px solid #52749a;border-radius:12px;background:#1b3150;color:#eaf5ff}
     footer{text-align:center;color:#8294b2;padding:34px 0 0;font-size:.88rem}
-    @media(max-width:700px){.wrap{padding-top:22px}.hero{grid-template-columns:1fr;padding:28px 23px}.avatar{grid-row:1;width:112px;height:112px}.grid{grid-template-columns:1fr}.feature{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.section-head{align-items:flex-start;flex-direction:column}}
+    @media(max-width:700px){.wrap{padding-top:22px}.hero{grid-template-columns:1fr;padding:28px 23px}.avatar{grid-row:1;width:150px;height:150px}.grid{grid-template-columns:1fr}.feature{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.section-head{align-items:flex-start;flex-direction:column}}
   </style>
 </head>
 <body>
 <main class="wrap">
   <nav class="nav" aria-label="主要導覽">
     <strong>FIELD · PORTFOLIO</strong>
-    <div class="nav-links"><a href="#about">關於我</a><a href="#skills">專長</a><a href="#projects">專案</a><a href="#teaching">教學</a></div>
+    <div class="nav-links"><a href="#about">關於我</a><a href="#skills">專長</a><a href="#projects">個人專案</a><a href="#teaching">教學專題</a><a href="#approach">實作方法</a><a href="#learning">學習方向</a></div>
   </nav>
 
   <header class="hero" id="about">
@@ -52,13 +52,13 @@
       <span class="eyebrow">PERSONAL PROFILE & PROJECTS</span>
       <h1>Field</h1>
       <div class="subtitle">AI 專案講師 × 自動化技術開發｜AI Project Instructor & Automation Developer</div>
-      <p class="lead">我使用 Python 與 API 串接派車、報表與通知流程，也帶領學員運用 AI 將想法做成可測試的原型。專注於自動化開發、資訊教學與實作研究。</p>
+      <p class="lead">我是王城富，平時以 Field 作為作品集名稱。喜歡寫 Code，也喜歡把數學、人工智慧與實際問題連結起來。我的興趣包含游泳、桌球與五子棋；在程式方面，持續探索類神經網路、影像辨識、網頁開發與自動化工具。我也喜歡把學習過程整理成可以實際操作的專題，讓想法一步步變成作品。</p>
       <div class="contact">
         <a class="btn" href="https://github.com/wangcf-ai" target="_blank" rel="noopener">GitHub 個人帳號 ↗</a>
         <a class="btn" href="https://github.com/wangcf-ai/personal_page" target="_blank" rel="noopener">本網站原始碼 ↗</a>
       </div>
     </div>
-    <img class="avatar" src="https://rlme516896.github.io/rlme516896/field.webp" alt="Field 個人照片">
+    <img class="avatar" src="https://github.com/wangcf-ai.png" alt="GitHub 個人頭像">
   </header>
 
   <section class="section" id="skills">
@@ -74,6 +74,15 @@
         <p>喜歡研究數學概念如何與程式及人工智慧結合。</p>
         <div class="chips"><span class="chip">類神經網路</span><span class="chip">數學</span><span class="chip">程式設計</span><span class="chip">AI 應用</span></div>
       </article>
+    </div>
+  </section>
+
+  
+  <section class="section" id="background">
+    <div class="section-head"><h2>個人簡介</h2><span class="en">PROFILE</span></div>
+    <div class="grid">
+      <article class="card"><h3>我的特質</h3><p>喜歡拆解問題、研究原理，再透過程式把解法做出來。面對新工具時，會先理解基本操作，再逐步加入功能、測試結果並修正。</p></article>
+      <article class="card"><h3>興趣與日常</h3><p>寫 Code 是主要的創作興趣；游泳與桌球讓我保持活動，五子棋則讓我練習觀察局勢、規劃下一步。</p></article>
     </div>
   </section>
 
@@ -139,10 +148,22 @@
       <div class="timeline-item"><strong>人工智慧與類神經網路</strong><div class="muted">持續探索模型概念、影像辨識與 AI 應用。</div></div>
       <div class="timeline-item"><strong>程式設計與網頁開發</strong><div class="muted">透過 HTML、CSS、Python 與終端機工具實作想法。</div></div>
       <div class="timeline-item"><strong>專題導向教學</strong><div class="muted">設計實作流程，陪伴學員將想法發展成作品。</div></div>
+      <div class="timeline-item"><strong>資料與影像處理</strong><div class="muted">練習從資料蒐集、整理、定位到辨識，理解完整的 AI 專題流程。</div></div>
+      <div class="timeline-item"><strong>終端機與開發工具</strong><div class="muted">熟悉資料夾、檔案操作與 GitHub Pages，逐步建立獨立開發與發布網站的能力。</div></div>
     </div>
   </section>
 
-  <footer>© 2026 王城富 · Built with curiosity, code, and creativity.</footer>
+  <section class="section" id="contact">
+    <div class="section-head"><h2>網站與聯絡</h2><span class="en">LINKS</span></div>
+    <div class="card">
+      <p>這個網站用來整理個人學習方向、程式實作與教學專題。內容會隨著新作品與學習進度持續更新。</p>
+      <div class="contact">
+        <a class="btn" href="https://github.com/wangcf-ai" target="_blank" rel="noopener">GitHub 個人帳號 ↗</a>
+        <a class="btn" href="https://github.com/wangcf-ai/personal_page" target="_blank" rel="noopener">網站原始碼 ↗</a>
+      </div>
+    </div>
+  </section>
+  <footer>© 2026 王城富 · Field Portfolio · Built with curiosity and code.</footer>
 </main>
 </body>
 </html>
